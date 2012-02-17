@@ -1,4 +1,4 @@
-This repository contains several different Haskell (cabal) packages relating to CAS and queue/deque implementations.
+Haskell CAS & Lock-free Queues.
 
-More information (and links) should appear here in the future.
+This repository contains several distinct cabal packages relating to CAS and queue/deque implementations.  More information (and links) should appear here in the future.
 
